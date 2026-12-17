@@ -2628,7 +2628,7 @@ finance:
 
 - id: bear_chestnut
   name: 栗の山がクマに荒らされた
-  image: event.bear
+  image: farm.event.chestnut_bear
   only: [valley]
   after: [bear]
   probability: 0.95
@@ -2747,7 +2747,7 @@ finance:
 
 - id: company_farm
   name: 農業法人が話をしに来た
-  image: event.farm_successor
+  image: farm.event.company
   after: ["farm_successor:corporation"]
   probability: 1
   cooldown: 99
@@ -2779,7 +2779,7 @@ finance:
 
 - id: berry_house
   name: イチゴを作らないかと誘われた
-  image: event.farm_successor
+  image: farm.event.berry
   after: ["farm_successor:berry"]
   probability: 1
   cooldown: 99
@@ -5882,7 +5882,7 @@ finance:
 
 - id: startup_aid
   name: 起業の補助に申し込むか
-  image: move.decision.work
+  image: move.event.startup
   only: [tai]
   when: [{ var: flag.own, op: '>', value: 0 }, { var: year, op: '>', value: 2029 }, { var: year, op: '<', value: 2033 }]
   probability: 1
