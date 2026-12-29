@@ -143,5 +143,18 @@
   "move.event.outsider": { "file": "move.event.outsider.webp", "比率": "4:3", "説明": "夜、集会所の明るい窓を背に、雪道を1人で帰る人" },
   "move.event.startup": { "file": "move.event.startup.webp", "比率": "4:3", "説明": "手直しの途中の店の空き部屋と、書きかけの書類" },
 
+  "inn.place.lake": { "file": null, "比率": "4:3", "説明": "湯けむりの谷に建つ、築40年の温泉宿" },
+  "inn.place.town": { "file": null, "比率": "4:3", "説明": "町なかの通りに面した、2階建ての小さな宿" },
+  "inn.place.farm": { "file": null, "比率": "4:3", "説明": "畑と田んぼに囲まれた、古い農家の宿" },
+  "farm.place.plain": { "file": null, "比率": "4:3", "説明": "田植えを終えた、平場の広い田んぼ" },
+  "farm.place.garden": { "file": null, "比率": "4:3", "説明": "夜明け前の野菜畑で収穫する人" },
+  "farm.place.valley": { "file": null, "比率": "4:3", "説明": "沢沿いの段々の田んぼ。上の田は草に戻っている" },
+  "ride.place.cab": { "file": null, "比率": "4:3", "説明": "雪の駅前に並ぶタクシー" },
+  "ride.place.coach": { "file": null, "比率": "4:3", "説明": "湖を見下ろす車庫に並ぶバス" },
+  "ride.place.garage": { "file": null, "比率": "4:3", "説明": "谷の道沿いの整備工場とスタンド" },
+  "move.place.remote": { "file": null, "比率": "4:3", "説明": "路地に建つ古い借家と、子どもの自転車" },
+  "move.place.tai": { "file": null, "比率": "4:3", "説明": "湖のそばの古い平屋と、地図を抱えた若い人" },
+  "move.place.akiya": { "file": null, "比率": "4:3", "説明": "雪の積もった屋根の大きな古い農家" },
+
   "summary.main": { "file": "summary.main.webp", "比率": "16:9", "説明": "20年後の冬の夜。山に囲まれた盆地に、家々の灯りがともる" }
 }
